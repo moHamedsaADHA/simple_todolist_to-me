@@ -1,0 +1,47 @@
+/* Logo styling */
+.logo {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #14650039;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+}
+
+/* Task List */
+#taskList li {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+/* Completed Task */
+.completed {
+  text-decoration: line-through;
+  color: rgb(255, 0, 0);
+}
+
+/* Important Task */
+.important {
+  font-weight: bold;
+  color: #dc3545;
+}
+.btn.btn-secondary{
+    background-color: #ff0019;
+    border: none;
+}
+/* Task Date */
+.task-date {
+  font-size: 0.8rem;
+  color: #505050;
+}
